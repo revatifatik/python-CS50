@@ -5,8 +5,6 @@
 ## Overview
 Traveling can be exciting, but packing is often stressful. The **Travel Packing Assistant** is a Python program that helps users generate a personalized packing list based on their destination and the season in which they are traveling. By combining essential items with weather‑appropriate clothing, real‑time country information, and a touch of fun, the program ensures that users are well prepared for their trip without overpacking.
 
-This project was created as the final assignment for CS50P. It demonstrates the ability to design, implement, and test a Python application that goes beyond the scope of the course’s problem sets. The program is interactive, testable with `pytest`, and expandable with external libraries if desired.
-
 ---
 
 ## Files in the Project
