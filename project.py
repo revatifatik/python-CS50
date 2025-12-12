@@ -31,7 +31,7 @@ def get_country_info(country: str) -> dict:
     if response.status_code != 200:
         return {"Error": "Could not fetch country info"}
 
-    data = response.json()[0]
+    data = response.json()[-1]
 
     currency_info = "N/A"
     if "currencies" in data:
@@ -40,12 +40,16 @@ def get_country_info(country: str) -> dict:
         details = data["currencies"][code]
         currency_info = f"{details.get('name', 'Unknown')} ({code})"
 
+    languages = "N/A"
+    if "languages" in data:
+        languages = ", ".join(data["languages"].values())
+
     info = {
         "Official Name": f"{data.get('name', {}).get('official', 'N/A')}",
         "Region": data.get("region", "N/A"),
         "Subregion": data.get("subregion", "N/A"),
         "Currency": currency_info,
-        "Language": list(data.get("languages", {}).values())[0] if "languages" in data else "N/A",
+        "Language": languages,
         "Timezones": ", ".join(data.get("timezones", [])),
     }
     return info

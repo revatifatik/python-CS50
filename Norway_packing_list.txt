@@ -1,0 +1,19 @@
+Packing list for Norway
+========================================
+
+Travel Information:
+Official Name: Kingdom of Norway
+Region: Europe
+Subregion: Northern Europe
+Currency: Norwegian krone (NOK)
+Language: Norwegian Nynorsk, Norwegian Bokmål, Sami
+Timezones: UTC+01:00
+
+Optimized Packing List:
+- passport
+- gloves
+- toothbrush
+- snacks
+- phone charger
+- coat
+- scarf
